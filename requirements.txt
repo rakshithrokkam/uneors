@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+redis
+pymongo
+opentelemetry-api
+opentelemetry-sdk
+prometheus-client
+ujson
